@@ -1,2 +1,19 @@
 [Video Lesson](https://www.youtube.com/watch?v=RuGmc662HDg&list=PLF9mJC4RrjIhS4MMm0x72-qWEn1LRvPuW)
 ## First Video
+* Lektion 1 - Lession 1
+* BegruBungen - Greetings
+* Guten tag - good day
+* Guten Morgen - good morning
+* Guten Abend - good evening
+* Gute Nacht - good night
+* GruB gott - hello (Bavaria/Autria)
+* GruB Sie (pronounce - grus ze) - hello (formal)
+* GruB dich - hello (informal)
+* Servus - hello/bye (switzerland/south germany)
+* Tschus - bye (mostly used)
+* Ciao - bye (Itelian)
+* Auf wiedersehen - see you again
+* Auf wiederhoren - bye (telephone)
+* Bis bald - see you soon (mostly with friends)
+* Bis spater - see you later
+* 
