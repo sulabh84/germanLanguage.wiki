@@ -17,7 +17,7 @@
 * Bis spater - see you later
 * ![image](https://github.com/user-attachments/assets/26fe564f-0a56-4c0a-bb04-99181c39a96e)
 
-## Lektion 1 - Lession 1
+## Lektion 2 - Lession 2
 * Haufige redemittel - common phrases
 * Danke - Danke Schon - Thanks
 * Vielen Dank (Pro - fealan dank) - thank you very much
