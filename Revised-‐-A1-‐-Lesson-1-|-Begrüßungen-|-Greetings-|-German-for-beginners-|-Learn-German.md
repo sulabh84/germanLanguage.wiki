@@ -28,3 +28,5 @@
 * Es tut mir leid - i am sorry
 * Wie Bitte - i beg your pardon
 * noch einmal, bitte - once again please
+* Bitte wiederholen Sie - please repeat
+* 
