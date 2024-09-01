@@ -34,5 +34,6 @@
 * Ich spreche etwas Deutsch / Englisch - i speak a bit of german
 * Ich verstehe nicht - i dont understand
 * Ich WeiB nicht - i dont know
-* Eeine Ahnung - no idea
+* Keine Ahnung - no idea
+* Kein Problem - no problem
 * 
