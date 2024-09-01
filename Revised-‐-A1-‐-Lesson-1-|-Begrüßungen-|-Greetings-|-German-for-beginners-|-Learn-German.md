@@ -36,4 +36,6 @@
 * Ich WeiB nicht - i dont know
 * Keine Ahnung - no idea
 * Kein Problem - no problem
+* Einen Moment, bitte - just a moment please
+* Ja / Nein / Vielleicht - yes / no / may be
 * 
