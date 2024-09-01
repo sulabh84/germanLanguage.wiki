@@ -26,4 +26,5 @@
 * Entshuldigen Sie, Bitte - Excuse me please (Formal)
 * Entshuldigunge, Bitte - Excuse me please (inFormal)
 * Es tut mir leid - i am sorry
-* 
+* Wie Bitte - i beg your pardon
+* noch einmal, bitte - once again please
