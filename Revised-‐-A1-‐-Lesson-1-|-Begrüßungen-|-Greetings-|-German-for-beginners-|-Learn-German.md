@@ -29,4 +29,7 @@
 * Wie Bitte - i beg your pardon
 * noch einmal, bitte - once again please
 * Bitte wiederholen Sie - please repeat
+* sprechen Sie Deutsch? / Englisch? - Do you speak german or english?
+* Ich spreche kein Deutsch / Englisch -  i dont speak german or english
+* Ich spreche etwas Deutsch / Englisch - i speak a bit of german
 * 
