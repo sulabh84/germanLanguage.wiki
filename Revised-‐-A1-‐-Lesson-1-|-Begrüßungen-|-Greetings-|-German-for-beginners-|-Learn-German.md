@@ -1,6 +1,5 @@
 [Video Lesson](https://www.youtube.com/watch?v=RuGmc662HDg&list=PLF9mJC4RrjIhS4MMm0x72-qWEn1LRvPuW)
-## First Video
-* Lektion 1 - Lession 1
+## Lektion 1 - Lession 1
 * BegruBungen - Greetings
 * Guten tag - good day
 * Guten Morgen - good morning
@@ -16,5 +15,15 @@
 * Auf wiederhoren - bye (telephone)
 * Bis bald - see you soon (mostly with friends)
 * Bis spater - see you later
+* ![image](https://github.com/user-attachments/assets/26fe564f-0a56-4c0a-bb04-99181c39a96e)
+
+## Lektion 1 - Lession 1
+* Haufige redemittel - common phrases
+* Danke - Danke Schon - Thanks
+* Vielen Dank (Pro - fealan dank) - thank you very much
+* Bitte - Bitte Schon - you are welcome
+* Bitte - Please
+* Entshuldigen Sie, Bitte - Excuse me please (Formal)
+* Entshuldigunge, Bitte - Excuse me please (inFormal)
+* Es tut mir leid - i am sorry
 * 
-![image](https://github.com/user-attachments/assets/26fe564f-0a56-4c0a-bb04-99181c39a96e)
