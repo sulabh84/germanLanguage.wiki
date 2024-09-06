@@ -39,3 +39,10 @@
 * Einen Moment, bitte - just a moment please
 * Ja / Nein / Vielleicht - yes / no / may be
 * ![image](https://github.com/user-attachments/assets/b7ed6fe7-ec05-4ba9-b7c9-e42c7a8905b7)
+
+## Lektion 3 - Lession 3
+* zahl - singular
+* zahlen - plural
+* 0 - null
+* 1 - eins
+* 3 - zwei
