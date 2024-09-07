@@ -45,21 +45,22 @@
 * zahlen - Numbers (Plural)
 * 0 - null
 * 1 - eins
-* 3 - zwei (pron - swae)
-* 4
-* 5
-* 6
-* 7
-* 8
-* 9
-* 10
-* 11
-* 12
-* 13
-* 14
-* 15
-* 16
-* 17
-* 18
-* 19
-* 20 
+* 2 - zwei (pron - swae) (Pron - Z = TS)
+* 3 - drei
+* 4 - vier
+* 5 - funf  (U with 2 dots known as UMLAUT)
+* 6 - sechs - (pronc - zeks)
+* 7 - sieben - (pronc - zeben)
+* 8 - acht - (pronc - akht)
+* 9 - neun - (pronc - noen) ( EU pronounced as OI)
+* 10 - zehn - (pronc - sen)
+* 11 - elf
+* 12 - zwolf - (pronc - swolf)
+* 13 - drei + zehn = dreizehn 
+* 14 - vier + zehn = vierzehn
+* 15 - funfzehn
+* 16 - sechs + zehn = sechzehn
+* 17 - sieben + zehn = siebzehn
+* 18 - acht + zehn = achtzehn
+* 19 - neunzehn (pronc - noinzehn)
+* 20 - zwanzig - (pronc - swansich, some ppl pronc - swansig)
