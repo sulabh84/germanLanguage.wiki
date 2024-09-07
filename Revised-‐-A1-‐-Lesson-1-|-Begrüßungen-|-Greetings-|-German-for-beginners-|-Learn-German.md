@@ -68,4 +68,4 @@
 * Wie ist deine Handynummer - [Informal] - what is your mobile number
 * Meine Handynummer ist *** - my mobile number is
 * 0187 - 632 - 945 = null - eins - acht - sieben - sachs - drei - zwei - neun - vier - funf
-* 
+* ![image](https://github.com/user-attachments/assets/bcf0182e-e48e-4282-bc4e-956a03b6dd54)
