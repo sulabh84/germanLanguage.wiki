@@ -67,5 +67,5 @@
 * Wie ist Ihre Handynummer - (pronc - we ist ear handy nummer) [formal] - what is your mobile number
 * Wie ist deine Handynummer - [Informal] - what is your mobile number
 * Meine Handynummer ist *** - my mobile number is
-* 0187 - 632 - 945 = null - eins - ocht - sieben - sachs - drei - zwei - neun - vier - funf
+* 0187 - 632 - 945 = null - eins - acht - sieben - sachs - drei - zwei - neun - vier - funf
 * 
