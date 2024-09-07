@@ -41,8 +41,25 @@
 * ![image](https://github.com/user-attachments/assets/b7ed6fe7-ec05-4ba9-b7c9-e42c7a8905b7)
 
 ## Lektion 3 - Lession 3
-* zahl - singular
-* zahlen - plural
+* zahl - Number (Singular)
+* zahlen - Numbers (Plural)
 * 0 - null
 * 1 - eins
-* 3 - zwei
+* 3 - zwei (pron - swae)
+* 4
+* 5
+* 6
+* 7
+* 8
+* 9
+* 10
+* 11
+* 12
+* 13
+* 14
+* 15
+* 16
+* 17
+* 18
+* 19
+* 20 
