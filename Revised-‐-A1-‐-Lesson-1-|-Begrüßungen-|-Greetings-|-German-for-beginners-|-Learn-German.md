@@ -77,4 +77,9 @@
 * 23 - drei + und + zwanzig = dreiundzwanzig
 * 24 - fier + und + zwanzig = fierundzwanzig
 * 25 - funf + und + zwanzig = funfundzwanzig
+* 26 - sechs + und + zwanzig = sechsundzwanzig
+* 27 - sieben + und + zwanzig = siebenundzwanzig
+* 28 - acht + und + zwanzig = achtundzwanzig
+* 29 - neun + und + zwanzig = neunundzwanzig
+* 30 - dreiBig (Pronc - B has sound of ss)
 * 
