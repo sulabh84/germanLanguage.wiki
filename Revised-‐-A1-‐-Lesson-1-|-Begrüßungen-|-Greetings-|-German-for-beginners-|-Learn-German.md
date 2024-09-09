@@ -69,3 +69,12 @@
 * Meine Handynummer ist *** - my mobile number is
 * 0187 - 632 - 945 = null - eins - acht - sieben - sachs - drei - zwei - neun - vier - funf
 * ![image](https://github.com/user-attachments/assets/bcf0182e-e48e-4282-bc4e-956a03b6dd54)
+
+## Lektion 4 - Lession 4
+* zahlen - number
+* 21 - eins + und + zwanzig = einundzwanzig
+* 22 - zwei + und + zwanzig = zweiundzwanzig
+* 23 - drei + und + zwanzig = dreiundzwanzig
+* 24 - fier + und + zwanzig = fierundzwanzig
+* 25 - funf + und + zwanzig = funfundzwanzig
+* 
