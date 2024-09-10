@@ -82,4 +82,14 @@
 * 28 - acht + und + zwanzig = achtundzwanzig
 * 29 - neun + und + zwanzig = neunundzwanzig
 * 30 - dreiBig (Pronc - B has sound of ss)
-* 
+* 31 - einunddreiBig
+* 32 - zweiunddreiBig
+* 33 - dreiunddreiBig
+* 34 - vierunddreiBig
+* 35 - funfunddreiBig
+* 36 - sechsunddreiBig
+* 37 - seibenunddreiBig
+* 38 - achtunddreiBig
+* 39 - neununddreiBig
+* 40 - vierzig
+* 41 - 
