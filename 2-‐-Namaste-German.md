@@ -1,7 +1,8 @@
 ### Umlaut Alphabets
 * ![image](https://github.com/user-attachments/assets/cc36978b-f5a4-40aa-b591-1c4883b1fb49)
-* sdfsd
-* sdfsd
+### Exercise 
+* ![image](https://github.com/user-attachments/assets/c1f9266b-479b-4f4c-9973-253af7fd71cc)
+* ![image](https://github.com/user-attachments/assets/6e93fdf9-0ead-4d66-8448-7d48c17b4996)
 * sdfsd
 * sdfsd
 * sdfsd
