@@ -14,9 +14,10 @@
 * ![image](https://github.com/user-attachments/assets/b164dce9-eb7d-4a1b-a2bf-38d6f6559620)
 * ![image](https://github.com/user-attachments/assets/bdd80ed8-acfd-4ce7-a1a9-349a35205e14)
 * ![image](https://github.com/user-attachments/assets/0367ceb3-5720-40d1-acfc-28086afbfa4d)
-* sdfsdf
-* sdfsdf
-* sdfsdf
+### Consonants Rules
+* ![image](https://github.com/user-attachments/assets/24ae61a5-1e23-4c15-829a-c3aa23232f77)
+* ![image](https://github.com/user-attachments/assets/d27c42a5-3d8d-4949-ad9b-49f0a0f901f7)
+* ![image](https://github.com/user-attachments/assets/fcde2705-5d28-43bd-bf0e-d7fd62cddbfd)
 * sdfsdf
 * sdfsdf
 * sdfsdf
