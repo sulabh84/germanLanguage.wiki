@@ -2,9 +2,9 @@
 ### Vowel combination
 * ![image](https://github.com/user-attachments/assets/5f9fb529-9219-4cf2-9dac-f06030f62d08)
 * ![image](https://github.com/user-attachments/assets/21a942cc-5017-4c07-9e3a-eb4830fe89ab)
-* asdafsd
-* asdafsd
-* asdafsd
+* ![image](https://github.com/user-attachments/assets/b1bdd534-c721-40a8-ad48-d7c3cd347b67)
+* ![image](https://github.com/user-attachments/assets/cc40820e-ac13-4116-95aa-2522454caaba)
+* ![image](https://github.com/user-attachments/assets/7208d56b-69b2-42a5-ab5c-d224ccf002a2)
 * asdafsd
 * asdafsd
 * asdafsd
