@@ -5,9 +5,12 @@
 * ![image](https://github.com/user-attachments/assets/52bbf451-9e23-4391-9ab4-b5e8c07dc63b)
 * ![image](https://github.com/user-attachments/assets/ccb334b6-01e5-4209-974f-8aabacc869b9)
 * ![image](https://github.com/user-attachments/assets/07cda793-68a6-48c0-aed9-2a9b033cbf95)
+### Rule-1
 * ![image](https://github.com/user-attachments/assets/e35642b0-bad9-41d2-8f9c-d8f03a2eea19)
-* sdfsdf
-* sdfsdf
+### Vowels Rules
+* ![image](https://github.com/user-attachments/assets/6ecf9388-ba86-4c9d-a33d-1878311b332f)
+* ![image](https://github.com/user-attachments/assets/b17d30ba-018c-4831-8eeb-6201d836c403)
+* ![image](https://github.com/user-attachments/assets/a92518ec-4b26-4c6e-b2fb-0db634caac82)
 * sdfsdf
 * sdfsdf
 * sdfsdf
