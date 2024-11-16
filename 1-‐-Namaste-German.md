@@ -10,7 +10,8 @@
 * ![image](https://github.com/user-attachments/assets/cb13388a-6685-4465-93b9-0aa430a64d30)
 * ![image](https://github.com/user-attachments/assets/a6c1c822-68a0-4db5-98dc-ba1d4225c460)
 * ![image](https://github.com/user-attachments/assets/1bb6384a-b0a7-45f2-be6d-302397bb07ab)
-* asdafsd
+### Consonant Combinations
+* ![image](https://github.com/user-attachments/assets/f3a504ed-55c8-44c6-ba73-8fbe801db977)
 * asdafsd
 * asdafsd
 * asdafsd
