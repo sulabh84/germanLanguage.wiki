@@ -1,5 +1,5 @@
-### Vocabulary
-* cvcxvx
+### Vocabulary with gender
+* ![image](https://github.com/user-attachments/assets/12b134df-8229-4fab-b1ae-4e414068e7ab)
 * cvcxvx
 * cvcxvx
 * cvcxvx
