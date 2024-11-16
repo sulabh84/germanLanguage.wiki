@@ -12,10 +12,10 @@
 * ![image](https://github.com/user-attachments/assets/1bb6384a-b0a7-45f2-be6d-302397bb07ab)
 ### Consonant Combinations
 * ![image](https://github.com/user-attachments/assets/f3a504ed-55c8-44c6-ba73-8fbe801db977)
-* asdafsd
-* asdafsd
-* asdafsd
-* asdafsd
+* ![image](https://github.com/user-attachments/assets/f8d117d3-10d8-472a-8d6d-9497a2f1aece)
+* ![image](https://github.com/user-attachments/assets/4ab75d5b-94d6-4e5e-a2bc-f1c4f4aec98c)
+* ![image](https://github.com/user-attachments/assets/d52642a1-b3df-4d3b-b47c-737865ddeec6)
+* ![image](https://github.com/user-attachments/assets/91c4f8ce-d601-433b-be2d-e268562a2721)
 * asdafsd
 * asdafsd
 * asdafsd
