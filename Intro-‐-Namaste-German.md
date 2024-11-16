@@ -10,7 +10,7 @@
 ### Vowels Rules
 * ![image](https://github.com/user-attachments/assets/6ecf9388-ba86-4c9d-a33d-1878311b332f)
 * ![image](https://github.com/user-attachments/assets/b17d30ba-018c-4831-8eeb-6201d836c403)
-* ![image](https://github.com/user-attachments/assets/a92518ec-4b26-4c6e-b2fb-0db634caac82)
+* ![image](https://github.com/user-attachments/assets/8098d537-4633-4366-a418-be973c5480d3)
 * sdfsdf
 * sdfsdf
 * sdfsdf
