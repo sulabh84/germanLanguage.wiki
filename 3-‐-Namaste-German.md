@@ -1,8 +1,8 @@
 ### Vocabulary with gender
 * ![image](https://github.com/user-attachments/assets/12b134df-8229-4fab-b1ae-4e414068e7ab)
-* cvcxvx
-* cvcxvx
-* cvcxvx
+* ![image](https://github.com/user-attachments/assets/cc26984a-9dba-486b-94d0-8f5d6cba9b7b)
+* words ending with "chen" are nutar, Not much words are there not even 5 to 7%
+* ![image](https://github.com/user-attachments/assets/4190be08-a3b7-4e37-8093-08db44de5493)
 * cvcxvx
 * cvcxvx
 * cvcxvx
