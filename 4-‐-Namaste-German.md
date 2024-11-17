@@ -1,5 +1,5 @@
-### dsfgsd
-* cvcxvx
+### Propositions
+* ![image](https://github.com/user-attachments/assets/ceb59d58-acff-4664-b097-df2af6d2a36a)
 * cvcxvx
 * cvcxvx
 * cvcxvx
