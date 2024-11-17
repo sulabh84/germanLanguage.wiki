@@ -3,7 +3,7 @@
 * ![image](https://github.com/user-attachments/assets/cc26984a-9dba-486b-94d0-8f5d6cba9b7b)
 * words ending with "chen" are nutar, Not much words are there not even 5 to 7%
 * ![image](https://github.com/user-attachments/assets/4190be08-a3b7-4e37-8093-08db44de5493)
-* cvcxvx
+* ![image](https://github.com/user-attachments/assets/0ffe06a8-5411-4a13-b0cd-933fa5ecc8b9)
 * cvcxvx
 * cvcxvx
 * cvcxvx
