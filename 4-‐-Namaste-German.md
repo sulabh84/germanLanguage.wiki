@@ -1,6 +1,7 @@
-### Propositions
+### Phrases
 * ![image](https://github.com/user-attachments/assets/ceb59d58-acff-4664-b097-df2af6d2a36a)
-* cvcxvx
+### Exercise
+* ![image](https://github.com/user-attachments/assets/86bd7588-e733-4e1d-b028-f42212379bd3)
 * cvcxvx
 * cvcxvx
 * cvcxvx
