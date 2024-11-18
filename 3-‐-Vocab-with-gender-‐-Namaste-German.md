@@ -25,3 +25,4 @@
 * long - lang
 * bus - der bus
 * fast - schnell
+* friend - der Freund
