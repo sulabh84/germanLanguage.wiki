@@ -5,6 +5,8 @@
 * ![image](https://github.com/user-attachments/assets/86bd7588-e733-4e1d-b028-f42212379bd3)
 ### My & Your use
 * ![image](https://github.com/user-attachments/assets/d3fcdc94-71e8-4438-ac86-1b256c79431f)
+* ![image](https://github.com/user-attachments/assets/0ef06f7c-b124-45bf-9eb8-e8a427d0273f)
+* ![image](https://github.com/user-attachments/assets/f23199ca-11f0-4eb6-9938-1beabd1da3c7)
 ### Exercise
 * ![image](https://github.com/user-attachments/assets/2777eae4-a11e-4c48-9df7-0291780a945b)
 * cvcxvx
