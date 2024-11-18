@@ -1,10 +1,10 @@
 ### Nominative Pronouns (personal pronouns)
 * ![image](https://github.com/user-attachments/assets/4af47889-2864-4637-a2fe-a638199c1f8a)
 * "ihr" is called "you" and "your" both are different usecase, then how we know if it it used for "you" or "your"
-* cvcxvx
-* cvcxvx
-* cvcxvx
-* cvcxvx
+* after "your" will always have noun
+* ![image](https://github.com/user-attachments/assets/2faf74ee-4ff1-4bc9-8e8c-8973538aa911)
+* after "you" we can not have a noun, it will always be verb
+* ![image](https://github.com/user-attachments/assets/b8aa5045-19dd-45d0-aa54-158ed5c7cd76)
 * cvcxvx
 * cvcxvx
 * cvcxvx
