@@ -9,7 +9,7 @@
 * ![image](https://github.com/user-attachments/assets/f23199ca-11f0-4eb6-9938-1beabd1da3c7)
 ### Exercise
 * ![image](https://github.com/user-attachments/assets/2777eae4-a11e-4c48-9df7-0291780a945b)
-* cvcxvx
+* ![image](https://github.com/user-attachments/assets/ceb93b0c-531b-4614-a28f-aeec0fdeea31)
 * cvcxvx
 * cvcxvx
 * cvcxvx
