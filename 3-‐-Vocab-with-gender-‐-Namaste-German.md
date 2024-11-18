@@ -23,3 +23,5 @@
 * yellow - Gelb
 * big - groß
 * long - lang
+* bus - der bus
+* fast - schnell
