@@ -21,3 +21,4 @@
 * train - Der Zug
 * white - Weiß
 * yellow - Gelb
+* big - groß
