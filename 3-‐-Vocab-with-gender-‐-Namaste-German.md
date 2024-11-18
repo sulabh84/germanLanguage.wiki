@@ -31,4 +31,4 @@
 * new - neu
 * red - rot
 * laptop - der laptop
-* camera - der foto apprate
+* camera - der fotoapparat
