@@ -8,6 +8,15 @@
 * ![image](https://github.com/user-attachments/assets/8f028a70-2c4c-45be-8de1-3148dcf3fb36)
 * ![image](https://github.com/user-attachments/assets/558ee85b-835e-415e-85d6-d264154b7b0f)
 * ![image](https://github.com/user-attachments/assets/e2779a8e-75fc-4b91-8d87-f5813ad822d5)
+### Exercise
+* cvcxvx
+* cvcxvx
+* cvcxvx
+* cvcxvx
+* cvcxvx
+* cvcxvx
+* cvcxvx
+* cvcxvx
 * cvcxvx
 * cvcxvx
 * cvcxvx
