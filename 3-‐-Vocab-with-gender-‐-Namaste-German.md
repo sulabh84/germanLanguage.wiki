@@ -32,3 +32,4 @@
 * red - rot
 * laptop - der laptop
 * camera - der fotoapparat
+* short - kurz
