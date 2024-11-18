@@ -19,3 +19,4 @@
 * small - klein
 * pretty - hübsch
 * train - Der Zug
+* white - Weiß
