@@ -22,3 +22,4 @@
 * white - Weiß
 * yellow - Gelb
 * big - groß
+* long - lang
