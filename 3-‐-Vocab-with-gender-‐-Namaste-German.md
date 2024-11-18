@@ -26,3 +26,4 @@
 * bus - der bus
 * fast - schnell
 * friend - der Freund
+* bad - schlecht
