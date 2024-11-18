@@ -30,3 +30,4 @@
 * slow - langsam
 * new - neu
 * red - rot
+* laptop - der laptop
