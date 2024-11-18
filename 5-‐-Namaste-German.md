@@ -5,7 +5,7 @@
 * ![image](https://github.com/user-attachments/assets/2faf74ee-4ff1-4bc9-8e8c-8973538aa911)
 * after "you" we can not have a noun, it will always be verb
 * ![image](https://github.com/user-attachments/assets/b8aa5045-19dd-45d0-aa54-158ed5c7cd76)
-* cvcxvx
+* ![image](https://github.com/user-attachments/assets/8f028a70-2c4c-45be-8de1-3148dcf3fb36)
 * cvcxvx
 * cvcxvx
 * cvcxvx
