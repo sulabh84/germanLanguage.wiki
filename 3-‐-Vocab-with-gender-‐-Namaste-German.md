@@ -20,3 +20,4 @@
 * pretty - hübsch
 * train - Der Zug
 * white - Weiß
+* yellow - Gelb
