@@ -33,3 +33,4 @@
 * laptop - der laptop
 * camera - der fotoapparat
 * short - kurz
+* hat - der Hut
