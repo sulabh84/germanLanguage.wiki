@@ -27,3 +27,6 @@
 * fast - schnell
 * friend - der Freund
 * bad - schlecht
+* slow - langsam
+* new - neu
+* red - rot
