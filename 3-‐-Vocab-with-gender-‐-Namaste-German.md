@@ -14,7 +14,8 @@
 * ![image](https://github.com/user-attachments/assets/245703fd-3be6-48e4-82bf-85bbe159eeef)
 * ![image](https://github.com/user-attachments/assets/20947abd-4bd0-41f4-a5a9-3585b4178aed)
 * Black - Schwarz
-* Lady - Dame
+* Lady - Der Dame
 * Blue - Blau
 * small - klein
 * pretty - hübsch
+* train - Der Zug
