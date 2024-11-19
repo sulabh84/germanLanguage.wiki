@@ -34,3 +34,4 @@
 * camera - der fotoapparat
 * short - kurz
 * hat - der Hut
+* dress - das Kleid
