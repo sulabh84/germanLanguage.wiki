@@ -43,3 +43,4 @@
 * cousin - der Cousin
 * not - nicht
 * doctor - der Arzt
+* American - Amerikaner
