@@ -40,3 +40,4 @@
 * this - das
 * city - die Stadt
 * map - die Karte
+* cousin - der Cousin
