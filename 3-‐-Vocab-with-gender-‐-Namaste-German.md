@@ -48,3 +48,4 @@
 * parents - die Eltern
 * park - der Park
 * athelet - der Sportler
+* smart - klug
