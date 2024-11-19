@@ -50,3 +50,4 @@
 * athelet - der Sportler
 * smart - klug
 * newspaper - die Zeitung
+* library - die Bibliothek
