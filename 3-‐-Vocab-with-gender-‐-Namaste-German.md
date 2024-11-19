@@ -44,3 +44,5 @@
 * not - nicht
 * doctor - der Arzt
 * American - Amerikaner
+* parent - der Elternteil
+* parents - die Eltern
