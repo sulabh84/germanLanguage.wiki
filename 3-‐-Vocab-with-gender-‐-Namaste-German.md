@@ -46,3 +46,4 @@
 * American - Amerikaner
 * parent - der Elternteil
 * parents - die Eltern
+* park - der Park
