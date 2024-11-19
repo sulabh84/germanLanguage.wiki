@@ -1,6 +1,6 @@
 ### Exercise
 * ![image](https://github.com/user-attachments/assets/c2932d5b-713a-40d1-b34c-4b91d3a0e02e)
-* cvcxvx
+* ![image](https://github.com/user-attachments/assets/f0f56263-9f86-4b27-b57c-f9440d7a8a4b)
 * cvcxvx
 * cvcxvx
 * cvcxvx
