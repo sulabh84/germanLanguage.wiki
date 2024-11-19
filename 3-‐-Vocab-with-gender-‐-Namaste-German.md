@@ -37,3 +37,5 @@
 * dress - das Kleid
 * man - der mann
 * nice - nett
+* this - das
+* city - die Stadt
