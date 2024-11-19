@@ -35,3 +35,5 @@
 * short - kurz
 * hat - der Hut
 * dress - das Kleid
+* man - der mann
+* nice - nett
