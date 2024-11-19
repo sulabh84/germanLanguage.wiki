@@ -49,3 +49,4 @@
 * park - der Park
 * athelet - der Sportler
 * smart - klug
+* newspaper - die Zeitung
