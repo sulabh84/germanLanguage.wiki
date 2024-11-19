@@ -39,3 +39,4 @@
 * nice - nett
 * this - das
 * city - die Stadt
+* map - die Karte
