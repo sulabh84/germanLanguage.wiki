@@ -41,3 +41,4 @@
 * city - die Stadt
 * map - die Karte
 * cousin - der Cousin
+* not - nicht
