@@ -7,7 +7,7 @@
 ### First Verb or To be Verb
 * ![image](https://github.com/user-attachments/assets/353c0ba0-4022-4197-a4c2-872e4f1723c9)
 * ![image](https://github.com/user-attachments/assets/4fcc6337-ebe7-449f-b728-ae1a13d0d663)
-* cvcxvx
+* All plural are treated as "die" like die Eltern = the parents
 * cvcxvx
 * cvcxvx
 * cvcxvx
