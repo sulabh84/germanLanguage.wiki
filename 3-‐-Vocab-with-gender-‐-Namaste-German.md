@@ -53,3 +53,4 @@
 * library - die Bibliothek
 * friend - der Freund
 * girlfriend - die Freundin
+* german - deutscher
