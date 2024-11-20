@@ -64,3 +64,4 @@
 * whose - wessen
 * why - warum
 * when - wann
+* how - wie
