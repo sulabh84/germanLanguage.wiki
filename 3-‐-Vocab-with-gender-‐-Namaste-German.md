@@ -57,3 +57,4 @@
 * chair - der Stuhl
 * medical shop - die Apotheke
 * sick - krank
+* healthy - gesund
