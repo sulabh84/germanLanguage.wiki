@@ -58,3 +58,4 @@
 * medical shop - die Apotheke
 * sick - krank
 * healthy - gesund
+* no one - niemand
