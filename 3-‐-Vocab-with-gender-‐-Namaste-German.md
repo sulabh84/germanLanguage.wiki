@@ -59,3 +59,8 @@
 * sick - krank
 * healthy - gesund
 * no one - niemand
+* who - wer
+* what - was
+* whose - wessen
+* why - warum
+* when - wann
