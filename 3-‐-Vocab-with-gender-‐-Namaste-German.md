@@ -56,3 +56,4 @@
 * german - deutscher
 * chair - der Stuhl
 * medical shop - die Apotheke
+* sick - krank
