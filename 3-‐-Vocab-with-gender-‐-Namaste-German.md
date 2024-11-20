@@ -51,3 +51,5 @@
 * smart - klug
 * newspaper - die Zeitung
 * library - die Bibliothek
+* friend - der Freund
+* girlfriend - die Freundin
