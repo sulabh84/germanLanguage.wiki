@@ -54,3 +54,4 @@
 * friend - der Freund
 * girlfriend - die Freundin
 * german - deutscher
+* chair - der Stuhl
