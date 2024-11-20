@@ -9,7 +9,7 @@
 * ![image](https://github.com/user-attachments/assets/4fcc6337-ebe7-449f-b728-ae1a13d0d663)
 * All plural are treated as "die" like die Eltern = the parents
 * ![image](https://github.com/user-attachments/assets/df563c22-16ce-4117-83bd-c8ba0cc288ef)
-* cvcxvx
+* ![image](https://github.com/user-attachments/assets/2d0aeb40-91da-479c-bb7f-6b329ba0fc35)
 * cvcxvx
 * cvcxvx
 * cvcxvx
