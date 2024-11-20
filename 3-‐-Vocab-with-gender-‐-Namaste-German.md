@@ -55,3 +55,4 @@
 * girlfriend - die Freundin
 * german - deutscher
 * chair - der Stuhl
+* medical shop - die Apotheke
