@@ -4,7 +4,7 @@
 * There is : es gibt
 * dont use "ein" "eine" for professions
 * ![image](https://github.com/user-attachments/assets/99139632-6705-4877-b588-76b6513c27c5)
-* zxcz
+* ![image](https://github.com/user-attachments/assets/06165e9b-94f9-424a-a428-86b38ab25789)
 * zxcz
 * zxcz
 * zxcz
