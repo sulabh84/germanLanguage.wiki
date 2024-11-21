@@ -65,3 +65,4 @@
 * why - warum
 * when - wann
 * how - wie
+* apple - der Apfel
