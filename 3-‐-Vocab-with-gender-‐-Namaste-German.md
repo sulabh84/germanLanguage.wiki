@@ -66,3 +66,4 @@
 * when - wann
 * how - wie
 * apple - der Apfel
+* time - die Zeit
