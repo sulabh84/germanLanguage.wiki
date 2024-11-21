@@ -3,7 +3,7 @@
 * ![image](https://github.com/user-attachments/assets/6c598e60-e55a-4dc4-89ce-93377ca759f2)
 * There is : es gibt
 * dont use "ein" "eine" for professions
-* zxcz
+* ![image](https://github.com/user-attachments/assets/99139632-6705-4877-b588-76b6513c27c5)
 * zxcz
 * zxcz
 * zxcz
