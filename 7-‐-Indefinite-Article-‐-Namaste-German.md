@@ -5,7 +5,7 @@
 * dont use "ein" "eine" for professions
 * ![image](https://github.com/user-attachments/assets/99139632-6705-4877-b588-76b6513c27c5)
 * ![image](https://github.com/user-attachments/assets/06165e9b-94f9-424a-a428-86b38ab25789)
-* zxcz
+* ![image](https://github.com/user-attachments/assets/1eb4ea93-803b-43e7-9c95-33d9a8aaf427)
 * zxcz
 * zxcz
 * zxcz
