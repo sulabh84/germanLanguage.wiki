@@ -3,7 +3,7 @@
 * Possessive adjective is depend on the noun not to whom we are talking to 
 * Exp: if we are speaking to brother or sister saying "your uncle" = "ihr Onkel" in both the cases
 * ![image](https://github.com/user-attachments/assets/7a13f311-7ed3-4188-ad3b-0fb1af685088)
-* dfsdf
+* ![image](https://github.com/user-attachments/assets/4c667c8c-0609-40c8-88b1-3b21ee9762ab)
 * dfsdf
 * dfsdf
 * dfsdf
