@@ -9,7 +9,7 @@
 #### Practice
 * Q: we are having your books
 * A1: Wir haben ihr die bu:cker
-* A2: Wir haben din die bu:cher
+* A2: Wir haben dein die bu:cher
 * A3: Wir haben euer die bu:cher
 * sdfsd
 * sdfsd
