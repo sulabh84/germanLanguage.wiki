@@ -4,8 +4,8 @@
 * ![image](https://github.com/user-attachments/assets/7e1b1ef7-0d6f-43b2-905b-6838f1f0cfe6)
 * ![image](https://github.com/user-attachments/assets/0e4e7e64-415e-4e3d-ba9f-3dd998ecd17f)
 * ![image](https://github.com/user-attachments/assets/45c6f96f-30e2-460f-b549-6522c66273fe)
-* sdfsd
-* sdfsd
+#### Trick to remember: whenever there is question mark at the end, first reverse the order
+* ![image](https://github.com/user-attachments/assets/45c7e7fb-5029-4254-afed-2b69377e921c)
 * sdfsd
 * sdfsd
 * sdfsd
