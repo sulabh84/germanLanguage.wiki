@@ -68,3 +68,4 @@
 * apple - der Apfel
 * time - die Zeit
 * ![image](https://github.com/user-attachments/assets/e590e7c6-d96d-4a18-ae47-35400dfc34d9)
+* country - das Land
