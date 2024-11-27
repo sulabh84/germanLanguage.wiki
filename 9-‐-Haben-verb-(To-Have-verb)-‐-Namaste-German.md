@@ -1,6 +1,6 @@
 ### Haben verb (To Have verb)
 * ![image](https://github.com/user-attachments/assets/1df54923-8861-4945-93c1-28415a7fc031)
-* ![image](https://github.com/user-attachments/assets/6798935e-2d4b-4b57-beff-c20422c8bc90)
+* ![image](https://github.com/user-attachments/assets/e19406d6-28fc-4598-ae23-9e303acbbe9a)
 * sdfsd
 * sdfsd
 * sdfsd
