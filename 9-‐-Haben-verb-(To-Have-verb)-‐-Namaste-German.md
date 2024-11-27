@@ -6,8 +6,9 @@
 * ![image](https://github.com/user-attachments/assets/45c6f96f-30e2-460f-b549-6522c66273fe)
 #### Trick to remember: whenever there is question mark at the end, first reverse the order
 * ![image](https://github.com/user-attachments/assets/5e65c762-506a-4586-af93-d77dbf433b37)
-* sdfsd
-* sdfsd
+#### Practice
+* Q: we are having your books
+* A1: Wir haben ihr die bu:cker
 * sdfsd
 * sdfsd
 * sdfsd
