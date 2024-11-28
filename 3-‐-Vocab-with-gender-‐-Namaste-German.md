@@ -80,3 +80,4 @@
 * refrigerator - der Kühlschrank
 * living room - das Wohnzimmer
 * table - der Tisch
+* piano - das Klavier
