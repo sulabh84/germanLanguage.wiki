@@ -74,3 +74,4 @@
 * picture - das Bild
 * party - die Party
 * banana - die Banane
+* pilot - der Pilot
