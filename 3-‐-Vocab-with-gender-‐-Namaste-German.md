@@ -75,3 +75,4 @@
 * party - die Party
 * banana - die Banane
 * pilot - der Pilot
+* grandfather - der Großvater
