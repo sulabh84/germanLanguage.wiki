@@ -85,3 +85,4 @@
 * bed room - das Schlafzimmer
 * computer - Der Computer
 * shirt - das Hemd
+* apartment - die Wohnung
