@@ -21,14 +21,14 @@
 * A: Ich habe mein buch
 * Q: Do i have my book?
 * A: Habe ich mein buch?
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
+* Q: Am i having my book
+* A: Habe ich mein buch
+* Q: They have my laptop
+* A: Sie haben mein Laptop
+* Q: They have his laptop
+* A: Sie haben sein Laptop
+* Q: They have her laptop
+* A: Sie haben ihr Laptop
 * sdfsd
 * sdfsd
 * sdfsd
