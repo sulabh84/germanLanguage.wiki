@@ -86,3 +86,4 @@
 * computer - Der Computer
 * shirt - das Hemd
 * apartment - die Wohnung
+* student - der Student
