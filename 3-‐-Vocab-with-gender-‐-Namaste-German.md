@@ -81,3 +81,4 @@
 * living room - das Wohnzimmer
 * table - der Tisch
 * piano - das Klavier
+* dining room - das Esszimmer
