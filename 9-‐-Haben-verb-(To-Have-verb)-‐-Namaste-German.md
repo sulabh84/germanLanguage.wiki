@@ -31,14 +31,15 @@
 * A: Sie haben ihr Laptop
 * Q: They have our money
 * A: Sie haben unser Geld
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
+* Q: They are having his money
+* A: Sie haben sein Geld
+* Q: They are having her money
+* A: Sie haben ihr Geld
+* Q: They are having their money
+* A: Sie haben ihr Geld
+* They are having my money - Sie haben mein Geld
+* I am having my money - Ich habe mein Geld
+* Do you have my book - Haben Sie mein buch
+* Does he has my car - Hat er mein wagen
+* Does he has her money - Hat er ihr Geld
+* 
