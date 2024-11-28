@@ -83,3 +83,4 @@
 * piano - das Klavier
 * dining room - das Esszimmer
 * bed room - das Schlafzimmer
+* computer - Der Computer
