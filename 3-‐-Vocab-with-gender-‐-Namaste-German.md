@@ -79,3 +79,4 @@
 * clock - die Uhr
 * refrigerator - der Kühlschrank
 * living room - das Wohnzimmer
+* table - der Tisch
