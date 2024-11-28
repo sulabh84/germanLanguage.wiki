@@ -84,3 +84,4 @@
 * dining room - das Esszimmer
 * bed room - das Schlafzimmer
 * computer - Der Computer
+* shirt - das Hemd
