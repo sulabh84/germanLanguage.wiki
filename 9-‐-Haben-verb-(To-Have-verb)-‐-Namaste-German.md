@@ -29,8 +29,8 @@
 * A: Sie haben sein Laptop
 * Q: They have her laptop
 * A: Sie haben ihr Laptop
-* sdfsd
-* sdfsd
+* Q: They have our money
+* A: Sie haben unser Geld
 * sdfsd
 * sdfsd
 * sdfsd
