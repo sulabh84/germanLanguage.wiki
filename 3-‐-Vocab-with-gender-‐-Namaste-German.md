@@ -77,3 +77,4 @@
 * pilot - der Pilot
 * grandfather - der Großvater
 * clock - die Uhr
+* refrigerator - der Kühlschrank
