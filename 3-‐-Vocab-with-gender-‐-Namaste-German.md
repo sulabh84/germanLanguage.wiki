@@ -87,3 +87,4 @@
 * shirt - das Hemd
 * apartment - die Wohnung
 * student - der Student
+* washing machine - die Waschmaschine
