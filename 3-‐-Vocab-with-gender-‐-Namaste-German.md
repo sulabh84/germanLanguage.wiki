@@ -78,3 +78,4 @@
 * grandfather - der Großvater
 * clock - die Uhr
 * refrigerator - der Kühlschrank
+* living room - das Wohnzimmer
