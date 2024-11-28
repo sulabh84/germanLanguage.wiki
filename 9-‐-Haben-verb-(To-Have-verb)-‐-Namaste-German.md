@@ -11,16 +11,16 @@
 * A1: Wir haben ihr die bu:cker
 * A2: Wir haben dein die bu:cher
 * A3: Wir haben euer die bu:cher
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
+* Q: He has my mobile
+* A: Er hat mein Handy
+* Q: He is having my mobile
+* A: Er hat mein Handy
+* Q: I have my book
+* A: Ich habe mein buch
+* Q: I am having my book
+* A: Ich habe mein buch
+* Q: Do i have my book?
+* A: Habe ich mein buch?
 * sdfsd
 * sdfsd
 * sdfsd
