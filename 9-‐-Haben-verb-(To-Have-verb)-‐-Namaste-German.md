@@ -41,3 +41,4 @@
 * Does he has my car - Hat er mein wagen
 * Does he has her money - Hat er ihr Geld
 * Does she has her money - Hat sie ihr Geld
+* Does she has his money - Hat sie sein Geld
