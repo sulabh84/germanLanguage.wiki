@@ -73,3 +73,4 @@
 * bed - das bett
 * picture - das Bild
 * party - die Party
+* banana - die Banane
