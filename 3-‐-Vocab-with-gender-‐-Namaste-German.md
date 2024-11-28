@@ -71,3 +71,4 @@
 * country - das Land
 * company - die Firma / das Unternehmen
 * bed - das bett
+* picture - das Bild
