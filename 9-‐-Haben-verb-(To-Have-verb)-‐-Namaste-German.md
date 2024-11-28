@@ -33,10 +33,8 @@
 * A: Sie haben unser Geld
 * Q: They are having his money
 * A: Sie haben sein Geld
-* Q: They are having her money
-* A: Sie haben ihr Geld
-* Q: They are having their money
-* A: Sie haben ihr Geld
+* They are having her money - Sie haben ihr Geld
+* They are having their money - Sie haben ihr Geld
 * They are having my money - Sie haben mein Geld
 * I am having my money - Ich habe mein Geld
 * Do you have my book - Haben Sie mein buch
