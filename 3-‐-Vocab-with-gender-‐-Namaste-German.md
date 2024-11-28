@@ -76,3 +76,4 @@
 * banana - die Banane
 * pilot - der Pilot
 * grandfather - der Großvater
+* clock - die Uhr
