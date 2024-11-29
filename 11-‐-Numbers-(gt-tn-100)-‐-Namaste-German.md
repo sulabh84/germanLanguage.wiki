@@ -2,6 +2,43 @@
 * ![image](https://github.com/user-attachments/assets/57f63eb1-8948-4f16-becd-7d69b195357c)
 * ![image](https://github.com/user-attachments/assets/0a0dfab0-8054-43eb-9e47-c4dfc813653a)
 * ![image](https://github.com/user-attachments/assets/0615de85-1464-4af3-a770-3175e9110453)
+```
+454 - vier hundert vierundfunfzig
+654 - sachs hundert vierundfunfzig
+765 - sieben hundert fu:nfundsachzig
+543 - fu:nf hundert dreiundveirzig
+654 - sachs hundert veirundfu:nfzig
+
+789 - sieben hundert neunundachtzig
+909 - neun hundert neun
+104 - ein hundert vier
+193 - ein hundert dreiundneunzig
+768 - sieben hundert achtundsachzig
+
+888 - acht hundert achtundachtzig
+342 - drei hundert zweiundvierzig
+985 - neun hundert fu:nfundachtzig
+450 - vier hundert fu:nfzig
+200 - zwei hundert
+
+859 - acht hundert neunundfu:nfzig
+432 - vier hundert zweiunddreiBig
+444 - vier hundert vierundvierzig
+108 - ein hundert acht
+118 - ein hundert achtzehn
+
+784 - sieben hundert vierundachtzig
+321 - drei hundert einundzwanzig
+456 - vier hundert sachsundfu:nfzig
+986 - neun hundert sachsundachtzig
+901 - neun hundert ein
+
+894 - acht hundert vierundneunzig
+777 - sieben hundert siebenundsiebzig
+333 - drei hundert dreiunddreiBig
+543 - fu:nf hundert dreiundvierzig
+902 - neun hundert zwei
+```
 * sdfasdf
 * sdfasdf
 * sdfasdf
