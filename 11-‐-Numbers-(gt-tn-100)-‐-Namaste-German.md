@@ -31,7 +31,7 @@
 321 - drei hundert einundzwanzig
 456 - vier hundert sachsundfu:nfzig
 986 - neun hundert sachsundachtzig
-901 - neun hundert ein
+901 - neun hundert eins
 
 894 - acht hundert vierundneunzig
 777 - sieben hundert siebenundsiebzig
