@@ -39,7 +39,7 @@
 543 - fu:nf hundert dreiundvierzig
 902 - neun hundert zwei
 ```
-* sdfasdf
+* ![image](https://github.com/user-attachments/assets/2be5e5d4-5747-415c-ac91-e83f754d920c)
 * sdfasdf
 * sdfasdf
 * sdfasdf
