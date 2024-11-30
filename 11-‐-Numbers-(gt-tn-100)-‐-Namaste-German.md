@@ -40,7 +40,7 @@
 902 - neun hundert zwei
 ```
 * ![image](https://github.com/user-attachments/assets/2be5e5d4-5747-415c-ac91-e83f754d920c)
-* ![image](https://github.com/user-attachments/assets/7e1438dd-89d3-4184-93ab-798b44d62a61)
+* ![image](https://github.com/user-attachments/assets/dc61c839-752f-4b75-a181-ec47c23dcb27)
 * sdfasdf
 * sdfasdf
 * sdfasdf
