@@ -46,7 +46,7 @@
 99999 - neunundneunzig tousend neun hundert neunundneunzig
 87654 - siebenundachtzig tousend sachs hundert vierundfu:nfzig
 78781 - achtundsiebzig tousend sieben hundert einundachtzig
-12121 - zwo:lf tousend zwo:lf hundert eins
+12121 - zwo:lf tousend ein hundert einundzwanzig
 90087 - neunzig tousend siebenundachtzig
 34543 - vierunddreizig tousend fu:nf hundert dreiundvierzig
 ```
