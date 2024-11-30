@@ -43,22 +43,22 @@
 * ![image](https://github.com/user-attachments/assets/dc61c839-752f-4b75-a181-ec47c23dcb27)
 * ![image](https://github.com/user-attachments/assets/94d74f75-0d94-49a2-8872-8d0b7ed1be3a)
 ```
-99999 - neunundneunzig tousend neun hundert neunundneunzig
-87654 - siebenundachtzig tousend sachs hundert vierundfu:nfzig
-78781 - achtundsiebzig tousend sieben hundert einundachtzig
-12121 - zwo:lf tousend ein hundert einundzwanzig
-90087 - neunzig tousend siebenundachtzig
-34543 - vierunddreizig tousend fu:nf hundert dreiundvierzig
+99999 - neunundneunzig tausend neun hundert neunundneunzig
+87654 - siebenundachtzig tausend sachs hundert vierundfu:nfzig
+78781 - achtundsiebzig tausend sieben hundert einundachtzig
+12121 - zwo:lf tausend ein hundert einundzwanzig
+90087 - neunzig tausend siebenundachtzig
+34543 - vierunddreizig tausend fu:nf hundert dreiundvierzig
 ```
 * ![image](https://github.com/user-attachments/assets/65936e9b-8928-4035-95fa-3e0d0f3b6b4f)
 * ![image](https://github.com/user-attachments/assets/bdc4136e-6956-4f17-b0b8-5d04b7fb6994)
 ```
-123456789 - Eins hundert drieundzwanzig million vier hundert sachsundfu:nfzig tousend sieben hundert neunundachtzig
-989888989 - Neun hundert neunundachtzig million acht hundert achtundachtzig tousend neun hundert neunundachtzig
-765678765 - Sieben hundert fu:nfundsachzig million sachs hundert achtundsiebenzig tousend sieben hundert fu:nfundsachzig
-98456789 - Achtundneunzig million vier hundert sachsundfu:nfzig tousend sieben hundert neunundachtzig
-12343256 - Zwo:lf million drei hundert dreiundvierzig tousend zwei hundert sachsundfu:nfzig
-900123212 - Neun hundert million eins hundert dreiundzwanzig tousend zwei hundert zwo:lf
+123456789 - Eins hundert drieundzwanzig million vier hundert sachsundfu:nfzig tausend sieben hundert neunundachtzig
+989888989 - Neun hundert neunundachtzig million acht hundert achtundachtzig tausend neun hundert neunundachtzig
+765678765 - Sieben hundert fu:nfundsachzig million sachs hundert achtundsiebenzig tausend sieben hundert fu:nfundsachzig
+98456789 - Achtundneunzig million vier hundert sachsundfu:nfzig tausend sieben hundert neunundachtzig
+12343256 - Zwo:lf million drei hundert dreiundvierzig tausend zwei hundert sachsundfu:nfzig
+900123212 - Neun hundert million eins hundert dreiundzwanzig tausend zwei hundert zwo:lf
 ```
 * sdfasdf
 * sdfasdf
