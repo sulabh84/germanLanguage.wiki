@@ -50,7 +50,7 @@
 90087 - neunzig tousend siebenundachtzig
 34543 - vierunddreizig tousend fu:nf hundert dreiundvierzig
 ```
-* ![image](https://github.com/user-attachments/assets/4773b299-6750-47bd-be4a-061501559d50)
+* ![image](https://github.com/user-attachments/assets/65936e9b-8928-4035-95fa-3e0d0f3b6b4f)
 * sdfasdf
 * sdfasdf
 * sdfasdf
