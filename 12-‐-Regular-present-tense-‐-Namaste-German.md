@@ -1,6 +1,6 @@
 ### Regular present tense
-* jhjgjg
-* jhjgjg
+* ![image](https://github.com/user-attachments/assets/97b2aeef-ff2f-460c-a355-352666bc67d2)
+* ![image](https://github.com/user-attachments/assets/8e0f3a75-df8e-4159-8ab7-f275b4cc5b5d)
 * jhjgjg
 * jhjgjg
 * jhjgjg
