@@ -42,6 +42,14 @@
 * ![image](https://github.com/user-attachments/assets/2be5e5d4-5747-415c-ac91-e83f754d920c)
 * ![image](https://github.com/user-attachments/assets/dc61c839-752f-4b75-a181-ec47c23dcb27)
 * ![image](https://github.com/user-attachments/assets/94d74f75-0d94-49a2-8872-8d0b7ed1be3a)
+```
+99999 - neunundneunzig tousend neun hundert neunundneunzig
+87654 - siebenundachtzig tousend sachs hundert vierundfu:nfzig
+78781 - achtundsiebzig tousend sieben hundert einundachtzig
+12121 - zwo:lf tousend zwo:lf hundert eins
+90087 - neunzig tousend siebenundachtzig
+34543 - vierunddreizig tousend fu:nf hundert dreiundvierzig
+```
 * sdfasdf
 * sdfasdf
 * sdfasdf
