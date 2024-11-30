@@ -51,7 +51,15 @@
 34543 - vierunddreizig tousend fu:nf hundert dreiundvierzig
 ```
 * ![image](https://github.com/user-attachments/assets/65936e9b-8928-4035-95fa-3e0d0f3b6b4f)
-* sdfasdf
+* ![image](https://github.com/user-attachments/assets/bdc4136e-6956-4f17-b0b8-5d04b7fb6994)
+```
+123456789 - Eins hundert drieundzwanzig million vier hundert sachsundfu:nfzig tousend sieben hundert neunundachtzig
+989888989 - Neun hundert neunundachtzig million acht hundert achtundachtzig tousend neun hundert neunundachtzig
+765678765 - Sieben hundert fu:nfundsachzig million sachs hundert achtundsiebenzig tousend sieben hundert fu:nfundsachzig
+98456789 - Achtundneunzig million vier hundert sachsundfu:nfzig tousend sieben hundert neunundachtzig
+12343256 - Zwo:lf million drei hundert dreiundvierzig tousend zwei hundert sachsundfu:nfzig
+900123212 - Neun hundert million eins hundert dreiundzwanzig tousend zwei hundert zwo:lf
+```
 * sdfasdf
 * sdfasdf
 * sdfasdf
