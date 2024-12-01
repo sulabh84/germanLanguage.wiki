@@ -5,6 +5,81 @@
 * ![image](https://github.com/user-attachments/assets/73f7e142-046e-4b21-a525-093c734b1040)
 * ![image](https://github.com/user-attachments/assets/96503568-07d1-465b-aaf3-bc84820348ba)
 * ![image](https://github.com/user-attachments/assets/0f177a21-a728-49c9-89f8-2df80a1a5f5e)
+```
+
+wohnen - to live
+ich wohne, wir wohnen
+du wohnst, ihr wohnt
+Sie wohnen, Sie wohnen
+er wohnt
+sie wohnt 
+es wohnt,  sie wohnen
+
+fliegen - to fly
+ich fliege, wir fliegen
+du fliegst, ihr fliegt
+Sie fliegen, Sie fliegen
+er fliegt
+sie fliegt
+es fliegt, sie fliegen
+
+gehen - to walk
+ich gehe, wir gehen
+du gehst, ihr geht
+Sie gehen, Sie gehen
+er geht
+sie geht
+es geht, sie geht
+
+ho:ren - to hear
+ich ho:re, wir ho:ren
+du ho:rst, ihr ho:rt
+Sie ho:ren, Sie ho:ren
+er ho:rt
+sie ho:rt
+es ho:rt, sie ho:rt
+
+kaufen - to buy
+ich kaufe, wir kaufen
+du kaufst, ihr kauft
+Sie kaufen, Sie kaufen
+er kauft
+sie kauft
+es kauft, sie kaufen
+
+lernen - to learn
+ich lerne, wir lernen
+du lernst, ihr lernt
+Sie lernen, Sie lernen
+er lernt
+sie lernt
+es lernt, sie lernen
+
+machen - to do
+ich mache, wir machen
+du machst, ihr macht
+Sie machen, Sie machen
+er macht
+sie macht
+es macht, sie machen
+
+schreiben - to write
+ich schreibe, wir schreiben
+du schreibst, ihr schreibt
+Sie schreiben, Sie schreiben
+er schreibt
+sie schreibt
+es schreibt, sie schreiben
+
+trinken - to drink
+ich trinke, wir trinken
+du trinkst, ihr trinkt
+Sie trinken, Sie trinken
+er trinkt
+sie trinkt
+es trinkt, sie trinken
+
+```
 * jhjgjg
 * jhjgjg
 * jhjgjg
