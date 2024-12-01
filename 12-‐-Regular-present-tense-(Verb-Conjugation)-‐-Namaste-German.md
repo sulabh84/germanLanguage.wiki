@@ -83,7 +83,8 @@ es trinkt, sie trinken
 ```
 * ![image](https://github.com/user-attachments/assets/4ebd969d-e9b7-4c53-8c59-7ea9c6110c7c)
 * ![image](https://github.com/user-attachments/assets/0364df8f-19df-43dc-8ab9-34aabfe3f8ba)
-* jhjgjg
+### Exercise
+* ![image](https://github.com/user-attachments/assets/795d0f20-5fe2-4aa6-9715-228e41338954)
 * jhjgjg
 * jhjgjg
 * jhjgjg
