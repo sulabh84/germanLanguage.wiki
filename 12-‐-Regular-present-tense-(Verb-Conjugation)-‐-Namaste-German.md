@@ -89,7 +89,7 @@ es trinkt, sie trinken
 ```
 arbeiten - to work
 ich arbeite, wir arbeiten
-du arbeitest, ihr arbeiten
+du arbeitest, ihr arbeitet
 Sie arbeiten, Sie arbeiten
 er/sie/es arbeitet, sie arbeiten
 
