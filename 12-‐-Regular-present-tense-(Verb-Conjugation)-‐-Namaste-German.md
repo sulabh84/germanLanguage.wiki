@@ -81,7 +81,7 @@ sie trinkt
 es trinkt, sie trinken
 
 ```
-* jhjgjg
+* ![image](https://github.com/user-attachments/assets/4ebd969d-e9b7-4c53-8c59-7ea9c6110c7c)
 * jhjgjg
 * jhjgjg
 * jhjgjg
