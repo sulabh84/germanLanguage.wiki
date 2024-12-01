@@ -1,7 +1,8 @@
 ### Regular present tense (Verb Conjucation)
 * ![image](https://github.com/user-attachments/assets/cfcb09bd-57cd-4e4d-9249-5e4fac8f490e)
 * ![image](https://github.com/user-attachments/assets/8e0f3a75-df8e-4159-8ab7-f275b4cc5b5d)
-* jhjgjg
+### Excersice
+* ![image](https://github.com/user-attachments/assets/73f7e142-046e-4b21-a525-093c734b1040)
 * jhjgjg
 * jhjgjg
 * jhjgjg
