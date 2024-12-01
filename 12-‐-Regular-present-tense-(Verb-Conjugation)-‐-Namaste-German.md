@@ -118,6 +118,63 @@ er/sie/es sendet, sie senden
 * ![image](https://github.com/user-attachments/assets/0ae4d90b-1342-49c3-a3fe-b19a7d8f1d10)
 * ![image](https://github.com/user-attachments/assets/23045b1d-ab5d-4052-ba4c-d83c8fca1a92)
 * ![image](https://github.com/user-attachments/assets/e4470c91-1f4b-49af-a042-776b241ab601)
+```
+reiBen - to tear
+ich reiBe, wir reiBen
+du reiBt, ihr reiBt
+Sie reiBen, Sie reiBen
+er/sie/es reiBt, sie seiBen
+
+reisen - to travel
+ich reise, wir reisen
+du reist, ihr reist
+Sie reisen, Sie reisen
+er/sie/es reist, sie reisen
+
+setzen - to set
+ich setze, wir setzen
+du setzt, ihr setzt
+Sie setzen, Sie setzen
+er/sie/es setzt, sie setzen
+
+heiBen - to be called
+ich heiBe, wir heiBen
+du heiBt, ihr heiBt
+Sie heiBen, Sie heiBen
+er/sie/es heiBt, sie heiBen
+
+tanzen - to dance
+ich tanze, wir tanzen
+du tanzt, ihr tanzt
+Sie tanzen, Sie tanzen
+er/sie/es tanzt, sie tanzen
+
+sitzen - to sit
+ich sitze, wir sitzen
+du sitzt, ihr sitzt
+Sie sitzen, Sie sitzen
+er/sie/es sitzt, sie sitzen
+
+schmerzen - to hurt/to pain/to distress
+ich schmerze, wir schmerzen
+du schmerzt, ihr schmerzt
+Sie schmerzen, Sie schmerzen
+er/sie/es schmerzt, sie schmerzen
+
+beiBen - to bite
+ich beiBe, wir beiBen
+du beiBt, ihr beiBt
+Sie beiBen, Sie beiBen
+er/sie/es beiBt, sie beiBen
+
+niesen - to sneeze 
+ich niese, wir niesen
+du niest, ihr niest
+Sie niesen, Sie niesen
+er/sie/es niest, sie niesen
+
+
+```
 * jhjgjg
 * jhjgjg
 * jhjgjg
