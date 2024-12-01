@@ -1,7 +1,7 @@
 ### Regular present tense (Verb Conjugation)
 * ![image](https://github.com/user-attachments/assets/cfcb09bd-57cd-4e4d-9249-5e4fac8f490e)
 * ![image](https://github.com/user-attachments/assets/8e0f3a75-df8e-4159-8ab7-f275b4cc5b5d)
-### Excersice
+#### Excersice
 * ![image](https://github.com/user-attachments/assets/73f7e142-046e-4b21-a525-093c734b1040)
 * ![image](https://github.com/user-attachments/assets/96503568-07d1-465b-aaf3-bc84820348ba)
 * ![image](https://github.com/user-attachments/assets/0f177a21-a728-49c9-89f8-2df80a1a5f5e)
@@ -83,7 +83,7 @@ es trinkt, sie trinken
 ```
 * ![image](https://github.com/user-attachments/assets/4ebd969d-e9b7-4c53-8c59-7ea9c6110c7c)
 * ![image](https://github.com/user-attachments/assets/0364df8f-19df-43dc-8ab9-34aabfe3f8ba)
-### Exercise
+#### Exercise
 * ![image](https://github.com/user-attachments/assets/795d0f20-5fe2-4aa6-9715-228e41338954)
 * jhjgjg
 * jhjgjg
