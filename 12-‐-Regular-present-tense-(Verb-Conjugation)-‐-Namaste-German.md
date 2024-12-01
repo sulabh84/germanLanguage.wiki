@@ -176,7 +176,8 @@ er/sie/es niest, sie niesen
 
 ```
 * ![image](https://github.com/user-attachments/assets/c92d0a44-cd96-4ee8-ba4e-2fbf095f9913)
-* jhjgjg
+#### Mix Exercise
+* ![image](https://github.com/user-attachments/assets/d4177253-5eb6-4307-a6cc-86ee805c3f6d)
 * jhjgjg
 * jhjgjg
 * jhjgjg
