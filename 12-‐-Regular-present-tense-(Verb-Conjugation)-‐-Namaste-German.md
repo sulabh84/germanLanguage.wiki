@@ -5,6 +5,7 @@
 * ![image](https://github.com/user-attachments/assets/73f7e142-046e-4b21-a525-093c734b1040)
 * ![image](https://github.com/user-attachments/assets/96503568-07d1-465b-aaf3-bc84820348ba)
 * ![image](https://github.com/user-attachments/assets/0f177a21-a728-49c9-89f8-2df80a1a5f5e)
+* ![image](https://github.com/user-attachments/assets/bee70440-8079-4d36-95cb-5c36b4d14cdb)
 ```
 
 wohnen - to live
