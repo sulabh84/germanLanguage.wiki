@@ -114,7 +114,7 @@ er/sie/es sendet, sie senden
 
 ```
 * ![image](https://github.com/user-attachments/assets/93edf725-7e77-42dc-8b22-3c98c587b7aa)
-* jhjgjg
+* ![image](https://github.com/user-attachments/assets/e2d70b94-9c7a-471b-8381-92fe5ff9d402)
 * jhjgjg
 * jhjgjg
 * jhjgjg
