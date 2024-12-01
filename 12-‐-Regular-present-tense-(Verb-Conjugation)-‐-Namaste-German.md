@@ -95,8 +95,23 @@ er/sie/es arbeitet, sie arbeiten
 
 finden - to find
 ich finde, wir finden
-du findest, ihr finden
-Sie finden, 
+du findest, ihr findet
+Sie finden, Sie finden
+er/sie/es findet, sie finden
+
+wetten - to bet
+ich wette, wir wetten
+du wettest, ihr wettet
+Sie wetten, Sie wetten
+er/sie/es wettet, sie wetten
+
+senden - to send
+ich sende, wir senden
+du sendest, ihr sendet
+Sie senden, Sie senden
+er/sie/es sendet, sie senden
+
+
 ```
 * jhjgjg
 * jhjgjg
