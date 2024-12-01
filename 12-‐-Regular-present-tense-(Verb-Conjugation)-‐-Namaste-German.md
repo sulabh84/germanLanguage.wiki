@@ -86,6 +86,18 @@ es trinkt, sie trinken
 #### Exercise
 * ![image](https://github.com/user-attachments/assets/795d0f20-5fe2-4aa6-9715-228e41338954)
 * ![image](https://github.com/user-attachments/assets/bf7a1788-d309-4a24-866e-87eefe3693ed)
+```
+arbeiten - to work
+ich arbeite, wir arbeiten
+du arbeitest, ihr arbeiten
+Sie arbeiten, Sie arbeiten
+er/sie/es arbeitet, sie arbeiten
+
+finden - to find
+ich finde, wir finden
+du findest, ihr finden
+Sie finden, 
+```
 * jhjgjg
 * jhjgjg
 * jhjgjg
