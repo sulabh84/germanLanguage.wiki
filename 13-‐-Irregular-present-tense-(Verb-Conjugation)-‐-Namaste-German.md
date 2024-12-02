@@ -4,7 +4,7 @@
 * ![image](https://github.com/user-attachments/assets/b0cf02fd-fe37-4510-86d2-19de9cc0afcf)
 * 80% are regular verbs
 * ![image](https://github.com/user-attachments/assets/4d104767-de24-49c2-b7df-8510c9011334)
-* dsfsd
+* ![image](https://github.com/user-attachments/assets/ec8b6356-3de9-44cd-94d0-4b6c21a599df)
 * dsfsd
 * dsfsd
 * dsfsd
