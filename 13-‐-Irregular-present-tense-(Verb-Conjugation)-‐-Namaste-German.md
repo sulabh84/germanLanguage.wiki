@@ -2,7 +2,7 @@
 * There is no way to find out if the verb is regular or irregular. We need to learn it that way.
 * 80% are regular verbs
 * ![image](https://github.com/user-attachments/assets/868e6b76-8c23-4b04-991a-c05af8b7de2c)
-* dsfsd
+* ![image](https://github.com/user-attachments/assets/b0cf02fd-fe37-4510-86d2-19de9cc0afcf)
 * dsfsd
 * dsfsd
 * dsfsd
