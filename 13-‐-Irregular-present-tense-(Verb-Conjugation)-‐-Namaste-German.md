@@ -1,7 +1,7 @@
 ### Irregular present tense (Verb Conjugation)
-* dsfsd
-* dsfsd
-* dsfsd
+* There is no way to find out if the verb is regular or irregular. We need to learn it that way.
+* 80% are regular verbs
+* ![image](https://github.com/user-attachments/assets/b9e3fdda-7328-42d3-9482-78aeee318607)
 * dsfsd
 * dsfsd
 * dsfsd
