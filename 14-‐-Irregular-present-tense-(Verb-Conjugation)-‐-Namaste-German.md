@@ -5,7 +5,7 @@
 * where do you work - wo arbeiten Sie? / wo arbeitest du?
 * what are you making - was machen Sie? / was machst du?
 * where is he working - wo arbeitet er?
-* dsfssd
+* is he traveling today? - reist er Heute?
 * dsfssd
 * dsfssd
 * dsfssd
