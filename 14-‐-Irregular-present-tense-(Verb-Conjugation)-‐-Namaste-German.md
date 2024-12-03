@@ -3,7 +3,7 @@
 * 500 verbs to be learn for B2
 ### Exercise sentences
 * where do you work - wo arbeiten Sie? / wo arbeitest du?
-* dsfssd
+* what are you making - was machen Sie? / was machst du?
 * dsfssd
 * dsfssd
 * dsfssd
