@@ -88,3 +88,4 @@
 * apartment - die Wohnung
 * student - der Student
 * washing machine - die Waschmaschine
+* ![image](https://github.com/user-attachments/assets/14b15c23-8fcd-4942-96c1-ae13111e5ff8)
