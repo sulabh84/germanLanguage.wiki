@@ -1,7 +1,8 @@
 ### Irregular present tense (Verb Conjugation)
 * ![image](https://github.com/user-attachments/assets/93e87c0f-5a41-4326-8a97-960729c4f140)
 * 500 verbs to be learn for B2
-* dsfssd
+### Exercise sentences
+* where do you work - wo arbeiten Sie? / wo arbeitest du?
 * dsfssd
 * dsfssd
 * dsfssd
