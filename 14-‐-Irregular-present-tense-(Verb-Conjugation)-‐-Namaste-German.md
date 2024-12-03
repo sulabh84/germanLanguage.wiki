@@ -1,5 +1,5 @@
 ### Irregular present tense (Verb Conjugation)
-* ![image](https://github.com/user-attachments/assets/ca8637fa-98bf-4ee4-aedc-367aacf41796)
+* ![image](https://github.com/user-attachments/assets/93e87c0f-5a41-4326-8a97-960729c4f140)
 * 500 verbs to be learn for B2
 * dsfssd
 * dsfssd
